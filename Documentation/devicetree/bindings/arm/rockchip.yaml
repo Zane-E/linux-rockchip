@@ -15,6 +15,11 @@ properties:
   compatible:
     oneOf:
 
+      - description: 100ASK DshanPi A1 CM5 on Raspberry Pi CM5 carriers
+        items:
+          - const: 100ask,dshanpi-a1-cm5
+          - const: rockchip,rk3576
+
       - description: 96boards RK3399 Ficus (ROCK960 Enterprise Edition)
         items:
           - const: vamrs,ficus
@@ -1074,6 +1079,26 @@ properties:
         items:
           - const: rockchip,rk3568-evb1-v10
           - const: rockchip,rk3568
+
+      - description: Seeed Studio reComputer RK3576 DevKit
+        items:
+          - const: seeed,recomputer-rk3576-devkit
+          - const: rockchip,rk3576
+
+      - description: Seeed Studio reComputer RK3576 Industrial
+        items:
+          - const: seeed,recomputer-rk3576-industrial
+          - const: rockchip,rk3576
+
+      - description: Seeed Studio reComputer RK3576 Module DevKit
+        items:
+          - const: seeed,recomputer-rk3576-module-devkit
+          - const: rockchip,rk3576
+
+      - description: Seeed Studio reComputer RK3588 DevKit
+        items:
+          - const: seeed,recomputer-rk3588-devkit
+          - const: rockchip,rk3588
 
       - description: Sinovoip RK3568 Banana Pi R2 Pro
         items:
